@@ -853,14 +853,7 @@ function viewBrand(slug) {
   /* base is optional: a brand that has not said where it is based simply has no
      location line under its name, rather than a guessed one. */
   var baseTown = b.base ? (es ? b.base.townEs : b.base.town) : '';
-  /* One line per category, so a name such as "Home & Living" never breaks
-     in the middle when a brand sits in more than one category. */
-  var cats = b.categories.map(function (id) {
-    var c = categoryById(id);
-    return c ? '<span>' + esc(nameOf(c)) + '</span>' : '';
-  }).join('');
-
-  /* Head: round logo (initials until the brand has one), name, base, category. */
+  /* Head: round logo (initials until the brand has one), name and optional base. */
   var logoHTML = b.logo
     ? '<div class="brand-logo"><img src="' + esc(b.logo) + '" alt=""></div>'
     : '<div class="brand-logo mono" style="background:' + tintFor(b.slug) + '" aria-hidden="true">' +
@@ -870,7 +863,6 @@ function viewBrand(slug) {
       '<div class="brand-head-text">' +
         '<h1 class="brand-name">' + esc(b.name) + '</h1>' +
         (b.base ? '<p class="brand-loc">' + ICONS.pin + '<span>' + esc(baseTown) + ', ' + esc(b.base.province) + '</span></p>' : '') +
-        '<p class="brand-cat">' + cats + '</p>' +
         (b.demo ? '<div class="brand-flags">' + exampleTagHTML(b) + '</div>' : '') +
       '</div>' +
     '</div>';
@@ -956,7 +948,6 @@ function viewBrand(slug) {
 
   render(
     backBtnHTML() +
-    brandHeroHTML(b) +
     headHTML +
     '<div class="sec"><h2>' + esc(s.about) + '</h2><div class="about">' + aboutHTML + '</div></div>' +
     examplesHTML +
