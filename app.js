@@ -472,6 +472,9 @@ function matchesSearchText(brand, text) {
   var query = norm(String(text || '').trim());
   if (!query) return true;
   if (norm(brand.name).indexOf(query) > -1) return true;
+  if ((catalogForBrand(brand).items || []).some(function (product) {
+    return norm(product.name.en).indexOf(query) > -1 || norm(product.name.es).indexOf(query) > -1;
+  })) return true;
   return brand.products.some(function (id) {
     var p = productById(id);
     return p && (norm(p.en).indexOf(query) > -1 || norm(p.es).indexOf(query) > -1);
@@ -879,7 +882,7 @@ function viewCatalogProduct(brandSlug, productId) {
   var es = state.lang === 'es';
   var description = String(nameOf(product.description)).split(/\n\s*\n/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
   var variants = (product.variants || []).map(function (variant) {
-    return '<li><span>' + esc(variant.size) + '</span><strong>' + esc(variant.price) + '</strong></li>';
+    return '<li><span>' + esc(typeof variant.size === 'object' ? nameOf(variant.size) : variant.size) + '</span><strong>' + esc(variant.price) + '</strong></li>';
   }).join('');
   render(back +
     '<article class="catalog-product">' +
@@ -927,7 +930,7 @@ function viewBrand(slug) {
   });
   /* Keep unmigrated photos and products until the brand's catalog is complete. */
   var examplesHTML = '';
-  if (!catalog.complete && b.photos && b.photos.length) {
+  if (!catalog.complete && catalog.showLegacyPhotos !== false && b.photos && b.photos.length) {
     examplesHTML =
       '<div class="sec"><h2>' + esc(s.examplesLabel) + '</h2><div class="examples">' +
       b.photos.map(function (src, i) {
@@ -945,7 +948,7 @@ function viewBrand(slug) {
     return p ? '<li style="margin:0;padding:3px 0">' + esc(nameOf(p)) + '</li>' : '';
   }).join('');
   var productsHTML = pills
-    ? '<div class="sec"><h2>' + esc(s.productsLabel) + '</h2><ul style="list-style:none;margin:0;padding:0">' + pills + '</ul></div>'
+    ? '<div class="sec"><h2>' + esc(catalogItems.length ? (es ? 'Otros productos' : 'Other products') : s.productsLabel) + '</h2><ul style="list-style:none;margin:0;padding:0">' + pills + '</ul></div>'
     : '';
 
   /* Where to buy: a heading, then one row per point of sale, then Shipping in
@@ -1277,11 +1280,19 @@ function wireSearchForm(opts) {
         if (b.published && norm(b.name).indexOf(q) > -1) {
           out.push({ id: b.slug, brand: true, label: b.name, n: out.length, rank: -1 });
         }
+        if (b.published) (catalogForBrand(b).items || []).forEach(function (product) {
+          if (norm(product.name.en).indexOf(q) > -1 || norm(product.name.es).indexOf(q) > -1) {
+            var label = nameOf(product.name);
+            if (!out.some(function (item) { return item.label === label; })) {
+              out.push({ id: product.id, catalog: true, label: label, note: b.name, n: out.length, rank: -.5 });
+            }
+          }
+        });
       });
       out.sort(function (a, b) { return a.rank - b.rank || a.n - b.n; });
       return out;
     }, function (it) {
-      state.productId = it.brand ? null : it.id;
+      state.productId = it.brand || it.catalog ? null : it.id;
       state.productText = it.label;
     });
 
