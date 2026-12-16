@@ -1,10 +1,5 @@
-/* Brand-specific product catalogs.
-   Product copy, sizes and prices transcribed from Nadine's paired photos/screenshots.
-   The 220 g tomato and pineapple marmalades are $8.00, confirmed by Nadine.
-   Tomatensauce / tomato sauce and Knochenbruehe / bone broth remain in the
-   legacy list at her request. showLegacyPhotos:false replaces the old gallery.
-   Hummus and Chombo Coco English copy translates the supplied Spanish text.
-   Product IDs preserve the existing search taxonomy. */
+/* Brand catalogs transcribed from Nadine's supplied photo and screenshot pairs.
+   Keep incomplete catalogs open for remaining products. */
 window.BRAND_CATALOGS = {
   "deli-saludable": {
     "complete": false,
@@ -371,5 +366,238 @@ window.BRAND_CATALOGS = {
       }
     ],
     "showLegacyPhotos": false
+  },
+  "tierra-viva": {
+    "complete": false,
+    "showLegacyPhotos": false,
+    "items": [
+      {
+        "id": "deodorant-mountain-mist",
+        "productIds": [
+          "deodorant"
+        ],
+        "name": {
+          "en": "Deodorant – Mountain Mist",
+          "es": "Desodorante – Mountain Mist"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "purified grass fed tallow",
+            "magnesium hydroxide",
+            "coconut oil",
+            "mct oil",
+            "arrowroot",
+            "beeswax",
+            "kaolin clay",
+            "lavender oil",
+            "eucalyptus oil",
+            "tea tree oil",
+            "patchouli oil"
+          ],
+          "es": [
+            "Sebo purificado de res alimentada con pasto",
+            "Hidróxido de magnesio",
+            "Aceite de coco",
+            "Aceite MCT",
+            "Arrurruz",
+            "Cera de abejas",
+            "Arcilla de caolín",
+            "Aceite de lavanda",
+            "Aceite de eucalipto",
+            "Aceite de árbol de té",
+            "Aceite de pachulí"
+          ]
+        },
+        "image": "catalog/tierra-viva/deodorant-mountain-mist.jpg",
+        "variants": [
+          {
+            "size": "65 ml",
+            "price": "B/. 9.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_9989.jpg",
+          "IMG_9990.PNG"
+        ]
+      },
+      {
+        "id": "deodorant-citrus-walk",
+        "productIds": [
+          "deodorant"
+        ],
+        "name": {
+          "en": "Deodorant – Citrus Walk",
+          "es": "Desodorante – Citrus Walk"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "purified grass fed tallow",
+            "magnesium hydroxide",
+            "coconut oil",
+            "mct oil",
+            "arrowroot",
+            "beeswax",
+            "kaolin clay",
+            "orange oil",
+            "lemon oil",
+            "cedarwood oil",
+            "patchouli oil"
+          ],
+          "es": [
+            "Sebo purificado de res alimentada con pasto",
+            "Hidróxido de magnesio",
+            "Aceite de coco",
+            "Aceite MCT",
+            "Arrurruz",
+            "Cera de abejas",
+            "Arcilla de caolín",
+            "Aceite de naranja",
+            "Aceite de limón",
+            "Aceite de cedro",
+            "Aceite de pachulí"
+          ]
+        },
+        "image": "catalog/tierra-viva/deodorant-citrus-walk.jpg",
+        "variants": [
+          {
+            "size": "65 ml",
+            "price": "B/. 9.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_9991.jpg",
+          "IMG_9992.PNG"
+        ]
+      },
+      {
+        "id": "deodorant-wildflower",
+        "productIds": [
+          "deodorant"
+        ],
+        "name": {
+          "en": "Deodorant – Wildflower",
+          "es": "Desodorante – Flor silvestre"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/deodorant-wildflower.jpg",
+        "variants": [
+          {
+            "size": "65 ml",
+            "price": "B/. 9.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_9993.jpg",
+          "IMG_9994.PNG"
+        ]
+      },
+      {
+        "id": "body-butter-garden-walk",
+        "productIds": [
+          "body-butter"
+        ],
+        "name": {
+          "en": "Whipped Tallow Body Butter – Garden Walk",
+          "es": "Loción de sebo – Garden Walk"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "purified grass fed tallow",
+            "mct oil",
+            "olive oil",
+            "arrowroot",
+            "french green clay",
+            "eucalyptus oil",
+            "lavender oil",
+            "lemon oil",
+            "lemon eucalyptus oil"
+          ],
+          "es": [
+            "Sebo purificado de res alimentada con pasto",
+            "Aceite MCT",
+            "Aceite de oliva",
+            "Arrurruz",
+            "Arcilla verde francesa",
+            "Aceite de eucalipto",
+            "Aceite de lavanda",
+            "Aceite de limón",
+            "Aceite de eucalipto limón"
+          ]
+        },
+        "image": "catalog/tierra-viva/body-butter-garden-walk.jpg",
+        "variants": [
+          {
+            "size": "50 g",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_9995.jpg",
+          "IMG_9996.PNG"
+        ]
+      },
+      {
+        "id": "body-butter-jasmine-orange",
+        "productIds": [
+          "body-butter"
+        ],
+        "name": {
+          "en": "Whipped Tallow Body Butter – Jasmine Orange",
+          "es": "Loción de sebo – Jazmín y Naranja"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "purified grass fed tallow",
+            "mct oil",
+            "olive oil",
+            "arrowroot",
+            "pink kaolin clay",
+            "jasmine oil",
+            "orange oil",
+            "frankincense oil"
+          ],
+          "es": [
+            "Sebo purificado de res alimentada con pasto",
+            "Aceite MCT",
+            "Aceite de oliva",
+            "Arrurruz",
+            "Arcilla de caolín rosa",
+            "Aceite de jazmín",
+            "Aceite de naranja",
+            "Aceite de incienso"
+          ]
+        },
+        "image": "catalog/tierra-viva/body-butter-jasmine-orange.jpg",
+        "variants": [
+          {
+            "size": "50 g",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_9997.jpg",
+          "IMG_9998.PNG"
+        ]
+      }
+    ]
   }
 };

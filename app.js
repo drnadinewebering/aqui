@@ -890,6 +890,9 @@ function viewCatalogProduct(brandSlug, productId) {
       '<img class="catalog-product-photo" src="' + esc(product.image) + '" alt="' + esc(nameOf(product.name)) + '">' +
       '<h1 class="catalog-product-title">' + esc(nameOf(product.name)) + '</h1>' +
       '<div class="catalog-product-description">' + description + '</div>' +
+      (product.ingredients && product.ingredients[state.lang] && product.ingredients[state.lang].length ?
+        '<section class="catalog-product-ingredients"><h2>' + (es ? 'Ingredientes' : 'Ingredients') + '</h2><ul>' +
+        product.ingredients[state.lang].map(function (ingredient) { return '<li>' + esc(ingredient) + '</li>'; }).join('') + '</ul></section>' : '') +
       (variants ? '<section class="catalog-variants"><h2>' + (es ? 'Tamaños y precios' : 'Sizes & prices') + '</h2><ul>' + variants + '</ul></section>' : '') +
     '</article>' + footerHTML());
 }
