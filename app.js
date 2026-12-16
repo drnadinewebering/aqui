@@ -844,6 +844,53 @@ function findHTML(href, icon, label, aria) {
            '<span class="find-dot">' + icon + '</span><span>' + esc(label) + '</span></a>';
 }
 
+
+/* Catalog entries belong to a brand; global product IDs remain search tags. */
+function catalogForBrand(brand) {
+  return window.BRAND_CATALOGS && window.BRAND_CATALOGS[brand.slug] || { complete: false, items: [] };
+}
+function catalogProductURL(brand, product) {
+  return '#/brand/' + encodeURIComponent(brand.slug) + '/product/' + encodeURIComponent(product.id);
+}
+function catalogHTML(brand) {
+  var items = catalogForBrand(brand).items || [];
+  if (!items.length) return '';
+  var title = state.lang === 'es' ? 'Catálogo de productos' : 'Product catalog';
+  return '<section class="sec product-catalog" id="brand-catalog" aria-labelledby="catalog-title">' +
+    '<h2 id="catalog-title">' + title + '</h2><ul class="catalog-list">' +
+    items.map(function (product) {
+      return '<li><a class="catalog-item" href="' + esc(catalogProductURL(brand, product)) + '">' +
+        '<img class="catalog-thumb" src="' + esc(product.image) + '" alt="" width="88" height="88" loading="lazy">' +
+        '<span class="catalog-item-text"><span class="catalog-item-name">' + esc(nameOf(product.name)) + '</span>' +
+        '<span class="catalog-item-summary">' + esc(nameOf(product.description)) + '</span></span>' +
+        chevronHTML('catalog-chevron') + '</a></li>';
+    }).join('') + '</ul></section>';
+}
+function viewCatalogProduct(brandSlug, productId) {
+  var b = brandBySlug(brandSlug);
+  if (!b) { location.replace('#/'); return; }
+  var product = (catalogForBrand(b).items || []).find(function (item) { return item.id === productId; });
+  var brandURL = '#/brand/' + encodeURIComponent(b.slug);
+  var back = '<a class="back" href="' + esc(brandURL) + '">' + chevronHTML('back-chev') + esc(t().back) + '</a>';
+  if (!product) {
+    render(back + '<h1 class="page-title">' + (state.lang === 'es' ? 'Producto no disponible' : 'Product unavailable') + '</h1>' + footerHTML());
+    return;
+  }
+  var es = state.lang === 'es';
+  var description = String(nameOf(product.description)).split(/\n\s*\n/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+  var variants = (product.variants || []).map(function (variant) {
+    return '<li><span>' + esc(variant.size) + '</span><strong>' + esc(variant.price) + '</strong></li>';
+  }).join('');
+  render(back +
+    '<article class="catalog-product">' +
+      '<a class="catalog-brand" href="' + esc(brandURL) + '">' + esc(b.name) + '</a>' +
+      '<img class="catalog-product-photo" src="' + esc(product.image) + '" alt="' + esc(nameOf(product.name)) + '">' +
+      '<h1 class="catalog-product-title">' + esc(nameOf(product.name)) + '</h1>' +
+      '<div class="catalog-product-description">' + description + '</div>' +
+      (variants ? '<section class="catalog-variants"><h2>' + (es ? 'Tamaños y precios' : 'Sizes & prices') + '</h2><ul>' + variants + '</ul></section>' : '') +
+    '</article>' + footerHTML());
+}
+
 function viewBrand(slug) {
   var s = t();
   var b = brandBySlug(slug);
@@ -872,9 +919,15 @@ function viewBrand(slug) {
     return '<p>' + esc(para) + '</p>';
   }).join('');
 
-  /* Product Examples: the brand's photos. Tap one to see it full screen. */
+  var catalog = catalogForBrand(b);
+  var catalogItems = catalog.items || [];
+  var migratedProductIds = [];
+  catalogItems.forEach(function (product) {
+    (product.productIds || []).forEach(function (id) { migratedProductIds.push(id); });
+  });
+  /* Keep unmigrated photos and products until the brand's catalog is complete. */
   var examplesHTML = '';
-  if (b.photos && b.photos.length) {
+  if (!catalog.complete && b.photos && b.photos.length) {
     examplesHTML =
       '<div class="sec"><h2>' + esc(s.examplesLabel) + '</h2><div class="examples">' +
       b.photos.map(function (src, i) {
@@ -885,7 +938,9 @@ function viewBrand(slug) {
       '</div></div>';
   }
 
-  var pills = b.products.map(function (id) {
+  var pills = (catalog.complete ? [] : b.products).filter(function (id) {
+    return migratedProductIds.indexOf(id) === -1;
+  }).map(function (id) {
     var p = productById(id);
     return p ? '<li style="margin:0;padding:3px 0">' + esc(nameOf(p)) + '</li>' : '';
   }).join('');
@@ -950,6 +1005,7 @@ function viewBrand(slug) {
     backBtnHTML() +
     headHTML +
     '<div class="sec"><h2>' + esc(s.about) + '</h2><div class="about">' + aboutHTML + '</div></div>' +
+    catalogHTML(b) +
     examplesHTML +
     productsHTML +
     buyHTML +
@@ -1423,6 +1479,11 @@ function route() {
   closePhoto();
   paintTabs();
 
+  var catalogRoute = /^#\/brand\/([^/]+)\/product\/([^/]+)$/.exec(h);
+  if (catalogRoute) {
+    try { return viewCatalogProduct(decodeURIComponent(catalogRoute[1]), decodeURIComponent(catalogRoute[2])); }
+    catch (_) { location.replace('#/'); return; }
+  }
   if (h.indexOf('#/brand/') === 0) return viewBrand(h.slice('#/brand/'.length));
   if (h === '#/results') {
     /* A place was typed but not chosen from the list. If it matches a listed
