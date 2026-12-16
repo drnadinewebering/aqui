@@ -1,5 +1,6 @@
 /* Brand catalogs transcribed from Nadine's supplied photo and screenshot pairs.
-   Keep incomplete catalogs open for remaining products. */
+   Peppermint essential oil price B/. 13.00 confirmed by Nadine in chat.
+   Incomplete catalogs retain unmigrated product categories. */
 window.BRAND_CATALOGS = {
   "deli-saludable": {
     "complete": false,
@@ -596,6 +597,1458 @@ window.BRAND_CATALOGS = {
         "sourceFiles": [
           "IMG_9997.jpg",
           "IMG_9998.PNG"
+        ]
+      },
+      {
+        "id": "body-butter-vanilla-latte",
+        "productIds": [
+          "body-butter"
+        ],
+        "name": {
+          "en": "Whipped Tallow Body Butter – Vanilla Latte",
+          "es": "Loción de sebo – Latte de Vainilla"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/body-butter-vanilla-latte.jpg",
+        "variants": [
+          {
+            "size": "50 g",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_9999.jpg",
+          "IMG_0001.PNG"
+        ]
+      },
+      {
+        "id": "toothpaste-tangerine",
+        "productIds": [
+          "toothpaste"
+        ],
+        "name": {
+          "en": "Toothpaste – Tangerine",
+          "es": "Pasta dental – Mandarina"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "glycerin",
+            "calcium carbonate",
+            "xylitol",
+            "cetearyl alcohol",
+            "arrowroot",
+            "hydroxyapatite",
+            "magnesium hydroxide",
+            "baking soda",
+            "xantham gum",
+            "essential oils"
+          ],
+          "es": [
+            "Glicerina",
+            "Carbonato de calcio",
+            "Xilitol",
+            "Alcohol cetearílico",
+            "Arrurruz",
+            "Hidroxiapatita",
+            "Hidróxido de magnesio",
+            "Bicarbonato de sodio",
+            "Goma xantana",
+            "Aceites esenciales"
+          ]
+        },
+        "image": "catalog/tierra-viva/toothpaste-tangerine.jpg",
+        "variants": [
+          {
+            "size": "150 g",
+            "price": "B/. 14.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0002.jpg",
+          "IMG_0003.PNG"
+        ]
+      },
+      {
+        "id": "foot-soak-calming",
+        "productIds": [
+          "foot-soak-salts"
+        ],
+        "name": {
+          "en": "Foot Soak Salts – Calming",
+          "es": "Sales para Remojar los Pies – Relajante"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "Epsom salt",
+            "baking soda",
+            "hibiscus flower",
+            "lavender flower",
+            "peppermint leaf",
+            "peppermint oil",
+            "lavender oil",
+            "orange oil"
+          ],
+          "es": [
+            "Sal de Epsom",
+            "Bicarbonato de sodio",
+            "Flor de hibisco",
+            "Flor de lavanda",
+            "Hoja de menta",
+            "Aceite de menta",
+            "Aceite de lavanda",
+            "Aceite de naranja"
+          ]
+        },
+        "image": "catalog/tierra-viva/foot-soak-calming.jpg",
+        "variants": [
+          {
+            "size": "250 g",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0004.jpg",
+          "IMG_0005.PNG"
+        ]
+      },
+      {
+        "id": "foot-soak-detoxing",
+        "productIds": [
+          "foot-soak-salts"
+        ],
+        "name": {
+          "en": "Foot Soak Salts – Detoxing",
+          "es": "Sales para Remojar los Pies – Detoxificante"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "epsom salt",
+            "baking soda",
+            "calendula flower",
+            "butterfly pea flower",
+            "basil leaf",
+            "orange oil",
+            "lemon oil",
+            "eucalyptus oil",
+            "rosemary oil",
+            "ginger oil"
+          ],
+          "es": [
+            "Sal de Epsom",
+            "Bicarbonato de sodio",
+            "Flor de caléndula",
+            "Flor de guisante mariposa",
+            "Hoja de albahaca",
+            "Aceite de naranja",
+            "Aceite de limón",
+            "Aceite de eucalipto",
+            "Aceite de romero",
+            "Aceite de jengibre"
+          ]
+        },
+        "image": "catalog/tierra-viva/foot-soak-detoxing.jpg",
+        "variants": [
+          {
+            "size": "250 g",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0006.jpg",
+          "IMG_0007.PNG"
+        ]
+      },
+      {
+        "id": "all-purpose-concentrate",
+        "productIds": [
+          "all-purpose-cleaner"
+        ],
+        "name": {
+          "en": "All Purpose Concentrate",
+          "es": "Concentrado Limpiador Multiusos"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "alcohol",
+            "decyl glucoside",
+            "glycerin",
+            "Defense blend essential oil"
+          ],
+          "es": [
+            "Alcohol",
+            "Decil glucósido",
+            "Glicerina",
+            "Mezcla de aceites esenciales Defense"
+          ]
+        },
+        "image": "catalog/tierra-viva/all-purpose-concentrate.jpg",
+        "variants": [
+          {
+            "size": "100 ml",
+            "price": "B/. 7.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0008.jpg",
+          "IMG_0009.PNG"
+        ]
+      },
+      {
+        "id": "all-purpose-cleaner",
+        "productIds": [
+          "all-purpose-cleaner"
+        ],
+        "name": {
+          "en": "All Purpose Cleaner – Defense Blend",
+          "es": "Limpiador Multiusos – Defense Blend"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "filtered water",
+            "alcohol",
+            "decyl glucoside",
+            "glycerin",
+            "Defense blend essential oil"
+          ],
+          "es": [
+            "Agua filtrada",
+            "Alcohol",
+            "Decil glucósido",
+            "Glicerina",
+            "Mezcla de aceites esenciales Defense"
+          ]
+        },
+        "image": "catalog/tierra-viva/all-purpose-cleaner.jpg",
+        "variants": [
+          {
+            "size": "480 ml",
+            "price": "B/. 9.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0010.jpg",
+          "IMG_0011.PNG"
+        ]
+      },
+      {
+        "id": "roller-cold-fever",
+        "productIds": [
+          "essential-oil-roller"
+        ],
+        "name": {
+          "en": "Cold & Fever Roller",
+          "es": "Roll-on para Resfriado y Fiebre"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "fractionated coconut oil",
+            "Defense blend oil",
+            "frankincense oil",
+            "Douglas fir oil",
+            "eucalyptus oil",
+            "tea tree oil"
+          ],
+          "es": [
+            "Aceite de coco fraccionado",
+            "Mezcla de aceites esenciales Defense",
+            "Aceite de incienso",
+            "Aceite de abeto Douglas",
+            "Aceite de eucalipto",
+            "Aceite de árbol de té"
+          ]
+        },
+        "image": "catalog/tierra-viva/roller-cold-fever.jpg",
+        "variants": [
+          {
+            "size": "10 ml",
+            "price": "B/. 10.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0012.jpg",
+          "IMG_0013.PNG"
+        ]
+      },
+      {
+        "id": "roller-after-bite",
+        "productIds": [
+          "essential-oil-roller"
+        ],
+        "name": {
+          "en": "After Bite Roller",
+          "es": "Roll-on para Picaduras de Insectos"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "fractionated coconut oil",
+            "lavender oil",
+            "peppermint oil",
+            "tea tree oil",
+            "orange oil"
+          ],
+          "es": [
+            "Aceite de coco fraccionado",
+            "Aceite de lavanda",
+            "Aceite de menta",
+            "Aceite de árbol de té",
+            "Aceite de naranja"
+          ]
+        },
+        "image": "catalog/tierra-viva/roller-after-bite.jpg",
+        "variants": [
+          {
+            "size": "10 ml",
+            "price": "B/. 8.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0014.jpg",
+          "IMG_0015.PNG"
+        ]
+      },
+      {
+        "id": "roller-headache-relief",
+        "productIds": [
+          "essential-oil-roller"
+        ],
+        "name": {
+          "en": "Headache Relief Roller",
+          "es": "Roll-on para el Dolor de Cabeza"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "fractionated coconut oil",
+            "peppermint oil",
+            "lavender oil",
+            "eucalyptus oil",
+            "frankincense oil",
+            "rosemary oil"
+          ],
+          "es": [
+            "Aceite de coco fraccionado",
+            "Aceite de menta",
+            "Aceite de lavanda",
+            "Aceite de eucalipto",
+            "Aceite de incienso",
+            "Aceite de romero"
+          ]
+        },
+        "image": "catalog/tierra-viva/roller-headache-relief.jpg",
+        "variants": [
+          {
+            "size": "10 ml",
+            "price": "B/. 8.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0016.jpg",
+          "IMG_0017.PNG"
+        ]
+      },
+      {
+        "id": "roller-joint-muscle",
+        "productIds": [
+          "essential-oil-roller"
+        ],
+        "name": {
+          "en": "Joint & Muscle Roller",
+          "es": "Roll-on para Articulaciones y Músculos"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "fractionated coconut oil",
+            "caster oil",
+            "frankincense oil",
+            "wintergreen oil",
+            "lavender oil"
+          ],
+          "es": [
+            "Aceite de coco fraccionado",
+            "Aceite de ricino",
+            "Aceite de incienso",
+            "Aceite de gaulteria",
+            "Aceite de lavanda"
+          ]
+        },
+        "image": "catalog/tierra-viva/roller-joint-muscle.jpg",
+        "variants": [
+          {
+            "size": "10 ml",
+            "price": "B/. 10.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0018.jpg",
+          "IMG_0019.PNG"
+        ]
+      },
+      {
+        "id": "ant-spray",
+        "productIds": [
+          "home-care"
+        ],
+        "name": {
+          "en": "Ant Spray",
+          "es": "Repelente de hormigas"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/ant-spray.jpg",
+        "variants": [
+          {
+            "size": "60 ml",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0020.jpg",
+          "IMG_0021.PNG"
+        ]
+      },
+      {
+        "id": "bug-off-repellent",
+        "productIds": [
+          "bug-repellent"
+        ],
+        "name": {
+          "en": "Bug Off! Repellent",
+          "es": "Repelente de Insectos – Bug Off!"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "alcohol",
+            "lemon eucalyptus oil",
+            "citronella oil",
+            "peppermint oil",
+            "lavender oil",
+            "tea tree oil"
+          ],
+          "es": [
+            "Alcohol",
+            "Aceite de eucalipto limón",
+            "Aceite de citronela",
+            "Aceite de menta",
+            "Aceite de lavanda",
+            "Aceite de árbol de té"
+          ]
+        },
+        "image": "catalog/tierra-viva/bug-off-repellent.jpg",
+        "variants": [
+          {
+            "size": "30 ml",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0022.jpg",
+          "IMG_0023.PNG"
+        ]
+      },
+      {
+        "id": "combat-toilet-spray",
+        "productIds": [
+          "toilet-spray"
+        ],
+        "name": {
+          "en": "Combat Toilet Spray",
+          "es": "Spray para Inodoros – Combat"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "alcohol",
+            "orange oil",
+            "lemon oil",
+            "eucalyptus oil",
+            "lavender oil",
+            "patchouli oil"
+          ],
+          "es": [
+            "Alcohol",
+            "Aceite de naranja",
+            "Aceite de limón",
+            "Aceite de eucalipto",
+            "Aceite de lavanda",
+            "Aceite de pachulí"
+          ]
+        },
+        "image": "catalog/tierra-viva/combat-toilet-spray.jpg",
+        "variants": [
+          {
+            "size": "60 ml",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0024.jpg",
+          "IMG_0025.PNG"
+        ]
+      },
+      {
+        "id": "board-butter",
+        "productIds": [
+          "board-butter"
+        ],
+        "name": {
+          "en": "Board Butter",
+          "es": "Mantequilla para Tablas"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "coconut oil",
+            "beeswax"
+          ],
+          "es": [
+            "Aceite de coco",
+            "Cera de abejas"
+          ]
+        },
+        "image": "catalog/tierra-viva/board-butter.jpg",
+        "variants": [
+          {
+            "size": "150 g",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0026.jpg",
+          "IMG_0027.PNG"
+        ]
+      },
+      {
+        "id": "laundry-detergent-unscented",
+        "productIds": [
+          "laundry-soap"
+        ],
+        "name": {
+          "en": "Laundry Detergent – Unscented",
+          "es": "Detergente para Ropa – Sin aroma"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "washing soda",
+            "borax",
+            "sodium percarbonate",
+            "coconut derived surfactant"
+          ],
+          "es": [
+            "Carbonato de sodio",
+            "Bórax",
+            "Percarbonato de sodio",
+            "Tensioactivo derivado del coco"
+          ]
+        },
+        "image": "catalog/tierra-viva/laundry-detergent-unscented.jpg",
+        "variants": [
+          {
+            "size": "1 kg",
+            "price": "B/. 16.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0028.jpg",
+          "IMG_0029.PNG"
+        ]
+      },
+      {
+        "id": "laundry-detergent-lavender",
+        "productIds": [
+          "laundry-soap"
+        ],
+        "name": {
+          "en": "Laundry Detergent – Lavender",
+          "es": "Detergente para Ropa – Lavanda"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "washing soda",
+            "borax",
+            "sodium percarbonate",
+            "coconut derived surfactant",
+            "lavender oil"
+          ],
+          "es": [
+            "Carbonato de sodio",
+            "Bórax",
+            "Percarbonato de sodio",
+            "Tensioactivo derivado del coco",
+            "Aceite de lavanda"
+          ]
+        },
+        "image": "catalog/tierra-viva/laundry-detergent-lavender.jpg",
+        "variants": [
+          {
+            "size": "1 kg",
+            "price": "B/. 16.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0030.jpg",
+          "IMG_0031.PNG"
+        ]
+      },
+      {
+        "id": "laundry-detergent-citrus",
+        "productIds": [
+          "laundry-soap"
+        ],
+        "name": {
+          "en": "Laundry Detergent – Citrus",
+          "es": "Detergente para Ropa – Cítrico"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "washing soda",
+            "borax",
+            "sodium percarbonate",
+            "coconut derived surfactant",
+            "orange oil",
+            "lemon oil"
+          ],
+          "es": [
+            "Carbonato de sodio",
+            "Bórax",
+            "Percarbonato de sodio",
+            "Tensioactivo derivado del coco",
+            "Aceite de naranja",
+            "Aceite de limón"
+          ]
+        },
+        "image": "catalog/tierra-viva/laundry-detergent-citrus.jpg",
+        "variants": [
+          {
+            "size": "1 kg",
+            "price": "B/. 16.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0032.jpg",
+          "IMG_0033.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-charcoal-fir",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Charcoal & Fir",
+          "es": "Jabón en Barra – Charcoal & Fir"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-charcoal-fir.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0034.jpg",
+          "IMG_0035.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-coffee-scrub",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Coffee Scrub",
+          "es": "Jabón en Barra – Coffee Scrub"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-coffee-scrub.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0036.jpg",
+          "IMG_0037.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-cool-mint",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Cool Mint",
+          "es": "Jabón en Barra – Cool Mint"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-cool-mint.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0038.jpg",
+          "IMG_0039.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-eucalyptus-lavender",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Eucalyptus Lavender",
+          "es": "Jabón en Barra – Eucalyptus Lavender"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-eucalyptus-lavender.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0040.jpg",
+          "IMG_0041.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-face-bar",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Face Bar",
+          "es": "Jabón en Barra – Face Bar"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-face-bar.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0042.jpg",
+          "IMG_0043.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-lotus-bloom",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Lotus Bloom",
+          "es": "Jabón en Barra – Lotus Bloom"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-lotus-bloom.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0044.jpg",
+          "IMG_0045.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-lavender-fog",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Lavender Fog",
+          "es": "Jabón en Barra – Lavender Fog"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-lavender-fog.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0046.jpg",
+          "IMG_0047.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-oat-honey",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Oat & Honey",
+          "es": "Jabón en Barra – Oat & Honey"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-oat-honey.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0048.jpg",
+          "IMG_0049.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-pure-free",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Pure & Free (Unscented)",
+          "es": "Jabón en Barra – Pure & Free (Sin aroma)"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-pure-free.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0050.jpg",
+          "IMG_0051.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-shampoo",
+        "productIds": [
+          "bar-soap",
+          "shampoo-bar"
+        ],
+        "name": {
+          "en": "Shampoo Bar",
+          "es": "Jabón en Barra – Shampoo"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-shampoo.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0052.jpg",
+          "IMG_0053.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-wild-orange",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Wild Orange",
+          "es": "Jabón en Barra – Wild Orange"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "essential oils for scent",
+            "herbs or clay powders for color"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceites esenciales para el aroma",
+            "Hierbas o arcillas en polvo para dar color"
+          ]
+        },
+        "image": "catalog/tierra-viva/bar-soap-wild-orange.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0054.jpg",
+          "IMG_0055.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-holiday-peppermint",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Peppermint Holiday",
+          "es": "Jabón en Barra – Menta Navideña"
+        },
+        "description": {
+          "en": "Peppermint with jojoba beads",
+          "es": "Menta con esferas de jojoba"
+        },
+        "image": "catalog/tierra-viva/bar-soap-holiday-peppermint.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0056.jpg",
+          "IMG_0057.PNG"
+        ]
+      },
+      {
+        "id": "bar-soap-cinnamon-sugar",
+        "productIds": [
+          "bar-soap"
+        ],
+        "name": {
+          "en": "Bar Soap – Cinnamon Sugar",
+          "es": "Jabón en Barra – Azúcar con canela"
+        },
+        "description": {
+          "en": "Cinnamon scent",
+          "es": "Aroma a canela"
+        },
+        "image": "catalog/tierra-viva/bar-soap-cinnamon-sugar.jpg",
+        "variants": [
+          {
+            "size": "",
+            "price": "B/. 5.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0058.jpg",
+          "IMG_0059.PNG"
+        ]
+      },
+      {
+        "id": "liquid-soap-unscented",
+        "productIds": [
+          "liquid-soap"
+        ],
+        "name": {
+          "en": "Liquid Soap – Unscented",
+          "es": "Jabón Líquido – Sin aroma"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "saponified olive oil"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceite de oliva saponificado"
+          ]
+        },
+        "image": "catalog/tierra-viva/liquid-soap-unscented.jpg",
+        "variants": [
+          {
+            "size": "470 ml",
+            "price": "B/. 9.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0060.jpg",
+          "IMG_0061.PNG"
+        ]
+      },
+      {
+        "id": "liquid-soap-cedar-grove",
+        "productIds": [
+          "liquid-soap"
+        ],
+        "name": {
+          "en": "Liquid Soap – Cedar Grove",
+          "es": "Jabón Líquido – Cedar Grove"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "ingredients": {
+          "en": [
+            "saponified coconut oil",
+            "saponified olive oil",
+            "orange oil",
+            "cedarwood oil",
+            "lemon oil",
+            "sage oil"
+          ],
+          "es": [
+            "Aceite de coco saponificado",
+            "Aceite de oliva saponificado",
+            "Aceite de naranja",
+            "Aceite de cedro",
+            "Aceite de limón",
+            "Aceite de salvia"
+          ]
+        },
+        "image": "catalog/tierra-viva/liquid-soap-cedar-grove.jpg",
+        "variants": [
+          {
+            "size": "470 ml",
+            "price": "B/. 9.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0062.jpg",
+          "IMG_0063.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-eucalyptus",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Eucalyptus Essential Oil",
+          "es": "Aceite Esencial de Eucalipto"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-eucalyptus.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 12.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0064.jpg",
+          "IMG_0065.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-tea-tree",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Tea Tree Essential Oil",
+          "es": "Aceite Esencial de Árbol de Té"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-tea-tree.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 14.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0066.jpg",
+          "IMG_0067.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-lavender",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Lavender Essential Oil",
+          "es": "Aceite Esencial de Lavanda"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-lavender.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 13.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0068.jpg",
+          "IMG_0069.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-rosemary",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Rosemary Essential Oil",
+          "es": "Aceite Esencial de Romero"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-rosemary.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 13.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0070.jpg",
+          "IMG_0071.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-frankincense",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Frankincense Essential Oil",
+          "es": "Aceite Esencial de Incienso"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-frankincense.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 42.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0072.jpg",
+          "IMG_0073.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-orange",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Orange Essential Oil",
+          "es": "Aceite Esencial de Naranja"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-orange.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 10.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0075.jpg",
+          "IMG_0076.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-clove",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Clove Essential Oil",
+          "es": "Aceite Esencial de Clavo"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-clove.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 14.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0077.jpg",
+          "IMG_0078.PNG"
+        ]
+      },
+      {
+        "id": "essential-oil-peppermint",
+        "productIds": [
+          "essential-oil"
+        ],
+        "name": {
+          "en": "Peppermint Essential Oil",
+          "es": "Aceite Esencial de Menta"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/essential-oil-peppermint.jpg",
+        "variants": [
+          {
+            "size": "15 ml",
+            "price": "B/. 13.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0079.jpg"
+        ],
+        "priceSource": "Confirmed by Nadine in chat"
+      },
+      {
+        "id": "coffee-body-scrub-vanilla-sugar",
+        "productIds": [
+          "skincare"
+        ],
+        "name": {
+          "en": "Coffee Scrub (Vanilla Sugar)",
+          "es": "Exfoliante corporal de café y azúcar"
+        },
+        "description": {
+          "en": "",
+          "es": ""
+        },
+        "image": "catalog/tierra-viva/coffee-body-scrub-vanilla-sugar.jpg",
+        "variants": [
+          {
+            "size": "300 g",
+            "price": "B/. 6.00"
+          }
+        ],
+        "sourceFiles": [
+          "IMG_0080.jpg",
+          "IMG_0081.PNG"
         ]
       }
     ]

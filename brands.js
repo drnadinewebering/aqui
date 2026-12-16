@@ -616,7 +616,7 @@ window.BRANDS = [
     categories: ["skincare", "living"],
     products: ["bar-soap", "liquid-soap", "all-purpose-cleaner", "laundry-soap", "toilet-spray",
                "bug-repellent", "board-butter", "dishwasher-soap", "deodorant", "body-butter",
-               "toothpaste", "foot-soak-salts", "essential-oil-roller", "home-care", "skincare"],
+               "toothpaste", "foot-soak-salts", "essential-oil-roller", "home-care", "skincare", "essential-oil", "shampoo-bar"],
     base: { town: "El Volcán", townEs: "El Volcán", province: "Chiriquí", lat: 8.7833, lng: -82.6333 },
     pos: [{"locationId":"red-barn"}],
     shipping: { type: "nationwide", provinces: [],
