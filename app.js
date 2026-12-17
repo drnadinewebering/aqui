@@ -856,19 +856,70 @@ function catalogForBrand(brand) {
 function catalogProductURL(brand, product) {
   return '#/brand/' + encodeURIComponent(brand.slug) + '/product/' + encodeURIComponent(product.id);
 }
+var catalogGroupState = {};
+function catalogItemHTML(brand, product, hidden) {
+  return '<li' + (hidden ? ' hidden' : '') + '><a class="catalog-item" href="' + esc(catalogProductURL(brand, product)) + '">' +
+    '<img class="catalog-thumb" src="' + esc(product.image) + '" alt="" width="88" height="88" loading="lazy">' +
+    '<span class="catalog-item-text"><span class="catalog-item-name">' + esc(nameOf(product.name)) + '</span>' +
+    '<span class="catalog-item-summary">' + esc(nameOf(product.description)) + '</span></span>' +
+    chevronHTML('catalog-chevron') + '</a></li>';
+}
 function catalogHTML(brand) {
-  var items = catalogForBrand(brand).items || [];
+  var catalog = catalogForBrand(brand), items = catalog.items || [];
   if (!items.length) return '';
-  var title = state.lang === 'es' ? 'Catálogo de productos' : 'Product catalog';
-  return '<section class="sec product-catalog" id="brand-catalog" aria-labelledby="catalog-title">' +
-    '<h2 id="catalog-title">' + title + '</h2><ul class="catalog-list">' +
-    items.map(function (product) {
-      return '<li><a class="catalog-item" href="' + esc(catalogProductURL(brand, product)) + '">' +
-        '<img class="catalog-thumb" src="' + esc(product.image) + '" alt="" width="88" height="88" loading="lazy">' +
-        '<span class="catalog-item-text"><span class="catalog-item-name">' + esc(nameOf(product.name)) + '</span>' +
-        '<span class="catalog-item-summary">' + esc(nameOf(product.description)) + '</span></span>' +
-        chevronHTML('catalog-chevron') + '</a></li>';
-    }).join('') + '</ul></section>';
+  var es = state.lang === 'es', title = es ? 'Catálogo de productos' : 'Product catalog';
+  var html = '<section class="sec product-catalog" id="brand-catalog" aria-labelledby="catalog-title"><h2 id="catalog-title">' + title + '</h2>';
+  if (!catalog.groups) return html + '<ul class="catalog-list">' + items.map(function (p) { return catalogItemHTML(brand, p); }).join('') + '</ul></section>';
+  var saved = catalogGroupState[brand.slug] || (catalogGroupState[brand.slug] = {filter:'', expanded:{}});
+  var assigned = [];
+  var groups = catalog.groups.map(function (group) {
+    var products = items.filter(function (p) {
+      if (assigned.indexOf(p.id) !== -1 || !(p.productIds || []).some(function (id) { return group.productIds.indexOf(id) !== -1; })) return false;
+      assigned.push(p.id); return true;
+    });
+    return {id:group.id, name:group.name, items:products};
+  }).filter(function (g) { return g.items.length; });
+  var remaining = items.filter(function (p) { return assigned.indexOf(p.id) === -1; });
+  if (remaining.length) groups.push({id:'other',name:{en:'Other products',es:'Otros productos'},items:remaining});
+  html += '<div class="catalog-filter"><label for="catalog-group-filter">' + (es ? 'Grupo de productos' : 'Product group') + '</label>' +
+    '<select id="catalog-group-filter"><option value="">' + (es ? 'Todos los grupos' : 'All groups') + '</option>' +
+    groups.map(function (g) { return '<option value="' + esc(g.id) + '"' + (saved.filter === g.id ? ' selected' : '') + '>' + esc(nameOf(g.name)) + ' (' + g.items.length + ')</option>'; }).join('') + '</select></div>';
+  groups.forEach(function (g) {
+    var expanded = !!saved.expanded[g.id], listId = 'catalog-group-' + g.id;
+    html += '<section class="catalog-group" data-catalog-group="' + esc(g.id) + '"' + (saved.filter && saved.filter !== g.id ? ' hidden' : '') +
+      ' aria-labelledby="' + listId + '-title"><h3 id="' + listId + '-title">' + esc(nameOf(g.name)) +
+      '<span class="catalog-group-count">' + g.items.length + '</span></h3><ul class="catalog-list" id="' + listId + '">' +
+      g.items.map(function (p, i) { return catalogItemHTML(brand, p, i >= 2 && !expanded); }).join('') + '</ul>';
+    if (g.items.length > 2) html += '<button type="button" class="catalog-more" data-catalog-more="' + esc(g.id) +
+      '" aria-controls="' + listId + '" aria-expanded="' + expanded + '" data-total="' + g.items.length + '">' +
+      (expanded ? (es ? 'Mostrar menos' : 'Show less') : (es ? 'Ver los ' : 'See all ') + g.items.length) +
+      '<span aria-hidden="true">' + (expanded ? '−' : '+') + '</span></button>';
+    html += '</section>';
+  });
+  return html + '</section>';
+}
+function wireCatalogGroups(brand) {
+  var filter = el('catalog-group-filter');
+  if (!filter) return;
+  var saved = catalogGroupState[brand.slug], es = state.lang === 'es';
+  filter.onchange = function () {
+    saved.filter = filter.value;
+    each('[data-catalog-group]', function (section) {
+      section.hidden = !!filter.value && section.getAttribute('data-catalog-group') !== filter.value;
+    });
+  };
+  each('[data-catalog-more]', function (button) {
+    button.onclick = function () {
+      var id = button.getAttribute('data-catalog-more'), expanded = !saved.expanded[id];
+      saved.expanded[id] = expanded;
+      var rows = el(button.getAttribute('aria-controls')).children;
+      for (var i = 2; i < rows.length; i++) rows[i].hidden = !expanded;
+      button.setAttribute('aria-expanded', String(expanded));
+      button.innerHTML = (expanded ? (es ? 'Mostrar menos' : 'Show less') : (es ? 'Ver los ' : 'See all ') + button.getAttribute('data-total')) +
+        '<span aria-hidden="true">' + (expanded ? '−' : '+') + '</span>';
+      if (!expanded) button.scrollIntoView({block:'nearest'});
+    };
+  });
 }
 function viewCatalogProduct(brandSlug, productId) {
   var b = brandBySlug(brandSlug);
@@ -1021,6 +1072,7 @@ function viewBrand(slug) {
     footerHTML()
   );
 
+  wireCatalogGroups(b);
   each('[data-back]', function (n) { n.onclick = function () { history.back(); }; });
   each('[data-photo]', function (n) {
     n.onclick = function () { openPhoto(n.getAttribute('data-photo'), n.getAttribute('aria-label')); };

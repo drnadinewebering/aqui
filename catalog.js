@@ -2051,6 +2051,95 @@ window.BRAND_CATALOGS = {
           "IMG_0081.PNG"
         ]
       }
+    ],
+    "groups": [
+      {
+        "id": "bar-soaps",
+        "name": {
+          "en": "Bar soaps",
+          "es": "Jabones en barra"
+        },
+        "productIds": [
+          "bar-soap"
+        ]
+      },
+      {
+        "id": "liquid-soaps",
+        "name": {
+          "en": "Liquid soaps",
+          "es": "Jabones líquidos"
+        },
+        "productIds": [
+          "liquid-soap"
+        ]
+      },
+      {
+        "id": "deodorants",
+        "name": {
+          "en": "Deodorants",
+          "es": "Desodorantes"
+        },
+        "productIds": [
+          "deodorant"
+        ]
+      },
+      {
+        "id": "bodycare",
+        "name": {
+          "en": "Body care",
+          "es": "Cuidado corporal"
+        },
+        "productIds": [
+          "body-butter",
+          "foot-soak-salts",
+          "skincare"
+        ]
+      },
+      {
+        "id": "oral-care",
+        "name": {
+          "en": "Oral care",
+          "es": "Cuidado bucal"
+        },
+        "productIds": [
+          "toothpaste"
+        ]
+      },
+      {
+        "id": "rollers",
+        "name": {
+          "en": "Essential oil rollers",
+          "es": "Roll-ons de aceites esenciales"
+        },
+        "productIds": [
+          "essential-oil-roller"
+        ]
+      },
+      {
+        "id": "oils",
+        "name": {
+          "en": "Essential oils",
+          "es": "Aceites esenciales"
+        },
+        "productIds": [
+          "essential-oil"
+        ]
+      },
+      {
+        "id": "home",
+        "name": {
+          "en": "Home care & repellents",
+          "es": "Limpieza del hogar y repelentes"
+        },
+        "productIds": [
+          "all-purpose-cleaner",
+          "home-care",
+          "bug-repellent",
+          "toilet-spray",
+          "board-butter",
+          "laundry-soap"
+        ]
+      }
     ]
   }
 };
