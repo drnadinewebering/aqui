@@ -639,6 +639,7 @@ function viewHome() {
       '<img src="mission.png" alt="">' +
       '<span><b>' + esc(s.missionTeaser) + '</b><span>' + esc(s.missionLink) + '</span></span>' +
     '</a>' +
+    shareHTML() +
     footerHTML();
 
   render(html);
@@ -1016,6 +1017,7 @@ function viewBrand(slug) {
     productsHTML +
     buyHTML +
     (find ? '<div class="sec"><h2>' + esc(s.linksLabel) + '</h2><div class="find">' + find + '</div></div>' : '') +
+    shareHTML(b) +
     footerHTML()
   );
 
@@ -1102,6 +1104,60 @@ function viewLegalDoc(which) {
   each('[data-back]', function (n) { n.onclick = function () { history.back(); }; });
 }
 
+
+/* Share only canonical app/brand URLs, without search or release parameters. */
+function shareHTML(brand) {
+  var es = state.lang === 'es';
+  var label = brand
+    ? (es ? 'Comparte esta marca con un amigo' : 'Share this brand with a friend')
+    : (es ? 'Comparte aquí con un amigo' : 'Share aquí with a friend');
+  var url = 'https://discoveraqui.app' + (brand ? '/#/brand/' + encodeURIComponent(brand.slug) : '');
+  return '<div class="share-section">' +
+    '<button type="button" class="share-action" data-share-url="' + esc(url) +
+    '" data-share-title="' + esc(brand ? brand.name + ' · aquí' : 'aquí') + '" aria-expanded="false" aria-controls="share-fallback">' +
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M7 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2"/></svg>' +
+    '<span>' + esc(label) + '</span></button>' +
+    '<div class="share-fallback" id="share-fallback" hidden>' +
+      '<label for="share-link">' + (es ? 'Enlace para compartir' : 'Link to share') + '</label>' +
+      '<input id="share-link" type="text" readonly value="' + esc(url) + '">' +
+      '<button type="button" class="share-copy">' + (es ? 'Copiar enlace' : 'Copy link') + '</button>' +
+    '</div><p class="share-status" role="status" aria-live="polite"></p></div>';
+}
+
+function wireShare() {
+  var button = document.querySelector('[data-share-url]');
+  if (!button) return;
+  var section = button.parentNode, panel = section.querySelector('.share-fallback');
+  var status = section.querySelector('.share-status'), copy = section.querySelector('.share-copy');
+  var input = section.querySelector('input'), es = state.lang === 'es';
+  function showLink() {
+    panel.hidden = false;
+    button.setAttribute('aria-expanded', 'true');
+  }
+  button.onclick = async function () {
+    status.textContent = '';
+    if (typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title: button.getAttribute('data-share-title'), url: button.getAttribute('data-share-url') });
+        return;
+      } catch (error) {
+        if (error && error.name === 'AbortError') return;
+      }
+    }
+    showLink();
+  };
+  input.onclick = function () { input.select(); };
+  copy.onclick = async function () {
+    try {
+      await navigator.clipboard.writeText(input.value);
+      status.textContent = es ? 'Enlace copiado.' : 'Link copied.';
+    } catch (_) {
+      input.focus(); input.select();
+      status.textContent = es ? 'Selecciona y copia el enlace de arriba.' : 'Select and copy the link above.';
+    }
+  };
+}
+
 function footerHTML() {
   var s = t();
   return '<div class="mini-foot">' +
@@ -1126,6 +1182,7 @@ function render(html) {
   if (retailMap) { retailMap.remove(); retailMap = null; }
   var v = el('view');
   v.innerHTML = html;
+  wireShare();
   window.scrollTo(0, 0);
   each('[data-go]', function (n) {
     n.onclick = function () { location.hash = n.getAttribute('data-go'); };

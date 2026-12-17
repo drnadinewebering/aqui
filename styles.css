@@ -562,3 +562,22 @@ a.teaser{color:inherit;text-decoration:none}
 .catalog-variants ul{list-style:none;padding:0;margin:0}
 .catalog-variants li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;font-size:16px}
 .catalog-variants strong{font-weight:600;color:var(--ink)}
+
+/* Quiet sharing actions at the end of home and brand content. */
+.share-section{margin-top:26px}
+.share-action{
+  display:inline-flex;align-items:center;gap:9px;max-width:100%;min-height:44px;
+  padding:8px 0;border:0;border-radius:0;background:none;
+  color:var(--btn);font:400 14px/1.45 var(--sans);text-align:left;cursor:pointer;
+}
+.share-action svg{width:20px;height:20px;flex:none}
+.share-action:hover span,.share-copy:hover{text-decoration:underline}
+.share-action:focus-visible,.share-copy:focus-visible{outline:2px solid var(--btn);outline-offset:4px}
+.share-fallback{margin-top:10px}
+.share-fallback[hidden]{display:none}
+.share-fallback label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+.share-fallback input{font-size:13px}
+.share-copy{border:0;background:none;color:var(--btn);padding:10px 0;min-height:44px;font-size:14px;cursor:pointer}
+.share-status{margin:4px 0 0;font-size:13px;color:var(--muted)}
+.share-status:empty{display:none}
+.share-section + .mini-foot{margin-top:22px}
